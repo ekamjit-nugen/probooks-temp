@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "synth": "cdk synth --quiet",
-    "build": "tsc -p tsconfig.json --noEmit",
+    "build": "node init && tsc -p tsconfig.json --noEmit",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "eslint bin lib test",
     "test": "vitest run"
