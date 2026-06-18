@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "prisma generate && nest build",
-    "start": "nest start",
-    "start:dev": "nest start --watch",
+    "build": "node init && prisma generate && nest build",
+    "start": "node init && nest start",
+    "start:dev": "node init && nest start --watch",
     "typecheck": "prisma generate && tsc -p tsconfig.json --noEmit",
     "lint": "eslint src",
     "test": "prisma generate && jest",
